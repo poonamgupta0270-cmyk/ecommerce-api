@@ -1,0 +1,7 @@
+{
+  "products": [
+    { "id": 1, "name": "Mobile", "price": 20000, "stock": 15 },
+    { "id": 2, "name": "Laptop", "price": 50000, "stock": 5 }
+  ],
+  "orders": []
+}
